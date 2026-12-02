@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35771023/README.md)
-# Identificação de Espécies de Íris — Machine Learning Aplicado (Aulas 1 a 20)
+# Projeto Machine Learning - iris
 
 **Instituição:** CETAM — Técnico em Inteligência Artificial  
 **Componente:** Machine Learning Aplicado (60h)  
