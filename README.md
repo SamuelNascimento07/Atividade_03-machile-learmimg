@@ -1,10 +1,10 @@
-# Critério 1 – Canvas e definição do problema
+# Critério 2 – Dados e análise exploratória (EDA)
 
-**Peso sugerido:** 10%
+**Peso sugerido:** 12%
 
-- Canvas do projeto: estrutura visual alinhando stakeholders, proposta de valor, objetivo de negócio, dados disponíveis, métricas de sucesso, riscos, premissas e planos de contingência.
-- Tradução de negócio para ML: definir classificação, regressão, ranqueamento, detecção de anomalias ou recomendação e a decisão prática tomada a partir da saída do modelo.
-- Métricas alinhadas ao impacto: conectar métricas técnicas (precision, recall, F1, AUC-ROC, RMSE, MAE) ao custo real de erros (falsos positivos vs. falsos negativos) e ao valor financeiro/operacional.
+- Origem e governança: documentar fontes dos dados, granularidade, janela temporal, permissões/privacidade e eventuais vieses de coleta.
+- Qualidade e estrutura: identificar valores ausentes, duplicatas, tipos incorretos, outliers, desbalanceamento de classes e cardinalidade de variáveis categóricas.
+- Descobertas e hipóteses: analisar distribuições, correlações e relações com a variável alvo para formular hipóteses concretas de engenharia de atributos antes de modelar.
 
 ## Checklist / Entregáveis
 
