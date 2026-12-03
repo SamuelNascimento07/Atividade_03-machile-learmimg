@@ -4,6 +4,10 @@
 
 ### CETAM · Técnico em Inteligência Artificial · AV03
 
+**👥 Alunos**
+
+João Vitor Carvalho Rodrigues · Samuel Nascimento
+
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
@@ -42,6 +46,7 @@
 |---|---|
 | **Instituição** | CETAM — Técnico em Inteligência Artificial |
 | **Componente** | Machine Learning Aplicado (60h) |
+| **Alunos** | João Vitor Carvalho Rodrigues · Samuel Nascimento |
 | **Base de dados** | `iris.csv` — 150 flores, 3 espécies (setosa, versicolor, virginica), 50 amostras cada |
 | **Variáveis** | 4 medidas contínuas em centímetros |
 | **Reprodutibilidade** | `SEED = 42` |
@@ -264,13 +269,3 @@ projeto-ml-iris-cetam/
 | [Q06](questoes_01_a_20/README_questao_06.md) | [Q07](questoes_01_a_20/README_questao_07.md) | [Q08](questoes_01_a_20/README_questao_08.md) | [Q09](questoes_01_a_20/README_questao_09.md) | [Q10](questoes_01_a_20/README_questao_10.md) |
 | [Q11](questoes_01_a_20/README_questao_11.md) | [Q12](questoes_01_a_20/README_questao_12.md) | [Q13](questoes_01_a_20/README_questao_13.md) | [Q14](questoes_01_a_20/README_questao_14.md) | [Q15](questoes_01_a_20/README_questao_15.md) |
 | [Q16](questoes_01_a_20/README_questao_16.md) | [Q17](questoes_01_a_20/README_questao_17.md) | [Q18](questoes_01_a_20/README_questao_18.md) | [Q19](questoes_01_a_20/README_questao_19.md) | [Q20](questoes_01_a_20/README_questao_20.md) |
-
----
-
-<div align="center">
-
-👤 **Seu Nome** · [GitHub](https://github.com/SEU-USUARIO)
-
-⭐ Se este projeto ajudou, deixe uma estrela no repositório.
-
-</div>
